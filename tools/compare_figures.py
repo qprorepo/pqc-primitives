@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""Compare freshly generated figures (build/figures/figN.pdf) with the figures shipped in the repository root.
-
-Both PDFs are rasterised at 60 dpi with `pdftoppm` (poppler-utils) and compared pixel by pixel.
-Exit status is 1 if any figure differs by more than the tolerance (mean absolute grey-level difference).
-Usage:  python tools/compare_figures.py [--tol 0.5] [--new build/figures] [--ref .]
-"""
 import argparse, glob, os, subprocess, sys, tempfile
 import numpy as np
 from PIL import Image
