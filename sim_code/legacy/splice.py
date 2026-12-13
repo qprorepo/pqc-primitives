@@ -1,6 +1,3 @@
-# PROVENANCE ONLY - not runnable from this repository.
-# One-off script that inserted the circuit layer into an earlier manuscript file
-# (main_with_new_figures.tex), which is not part of this repository. Kept unchanged below for the audit trail.
 import re
 s=open('main_with_new_figures.tex').read()
 def ins_after(s, anchor, text):
