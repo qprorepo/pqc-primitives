@@ -1,13 +1,9 @@
-"""Build all new circuit figures: simulate/verify -> write circuits/*.tex + circuits/verification_report.json,
-then splice into main_with_new_circuits.tex."""
 import json, math, os, re, sys
 import numpy as np
 import emit
 import gen_shor as S, gen_grover as G, gen_qec as Q, gen_qkd as K
 from qc import Op
 
-# Regenerated files go to build/circuits by default so that the hand-edited, manuscript-ready
-# files in circuits/ are never overwritten. Override with PQC_CIRCUITS_OUT.
 OUT = os.environ.get('PQC_CIRCUITS_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'build', 'circuits')
 os.makedirs(OUT, exist_ok=True)
 REP = {}
