@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Post-Quantum Cryptography: Quantum Threats and Resistant Primitives - manuscript sources, simulation code and verification data"
+type: software
+authors:
+  - family-names: "Sihare"
+    given-names: "Shyam R."
+    orcid: "https://orcid.org/0000-0003-2096-8273"
+    affiliation: "Dr. APJ Abdul Kalam Government College, Silvassa, Union Territory of Dadra and Nagar Haveli and Daman and Diu, India"
+license: MIT
+date-released: 2026-12-13
+keywords:
+  - post-quantum cryptography
+  - Shor's algorithm
+  - Grover's algorithm
+  - quantum circuits
+  - lattice-based cryptography
+  - hash-based cryptography
+  - code-based cryptography
+  - multivariate cryptography
+repository-code: "https://github.com/qprorepo/pqc-primitives"
+# doi: add only if a release is archived.
