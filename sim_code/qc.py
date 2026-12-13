@@ -1,11 +1,3 @@
-"""
-qc.py -- tiny circuit toolkit used for the new circuit figures.
-
-One gate list drives THREE things, so a figure can never disagree with what was verified:
-  1. a state-vector simulator (numpy) used to check the circuit numerically,
-  2. gate / depth counters (resource table),
-  3. a quantikz (LaTeX) emitter.
-"""
 import math
 import numpy as np
 
