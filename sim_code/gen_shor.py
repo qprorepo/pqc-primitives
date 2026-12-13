@@ -1,5 +1,3 @@
-"""Shor-family circuits: N=15 compiled order finding, Cuccaro adder + Clifford+T Toffoli,
-Beauregard QFT modular adder / controlled multiplier, Shor discrete-log over Z_17^*."""
 import math
 import numpy as np
 from qc import *
