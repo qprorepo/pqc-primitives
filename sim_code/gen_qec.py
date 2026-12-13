@@ -1,4 +1,3 @@
-"""QEC circuits: Steane [[7,1,3]] encoder + Steane-type error correction, rotated d=3 surface code round."""
 import itertools, math
 import numpy as np
 import stim
