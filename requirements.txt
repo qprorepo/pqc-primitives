@@ -1,0 +1,8 @@
+# Versions with which the shipped figures and verification report were reproduced
+# (pixel-identical figures, identical verification report); Python 3.13.
+numpy==2.5.3
+scipy==1.18.1
+matplotlib==3.11.2
+sympy==1.14.0
+stim==1.16.0
+Pillow==13.0.0
