@@ -1,10 +1,3 @@
-#!/usr/bin/env python3
-"""Compare the regenerated circuit verification report with the one shipped in circuits/.
-
-Usage:  python tools/check_circuits.py [--new build/circuits/verification_report.json]
-                                       [--ref circuits/verification_report.json] [--tol 1e-9]
-Exit status 1 if any entry differs (numbers within --tol, everything else exactly).
-"""
 import argparse, json, sys
 
 
