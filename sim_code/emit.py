@@ -1,4 +1,3 @@
-"""LaTeX wrappers shared by all generators."""
 
 def panel(tex, letter=None, scale_note=None):
     s = ''
@@ -8,7 +7,6 @@ def panel(tex, letter=None, scale_note=None):
     return s
 
 def figure(panels, caption, label, pos='!htbp'):
-    """panels: list of (letter or None, quantikz string)"""
     body = ''.join(panel(t, l) for l, t in panels)
     return ('\\begin{figure}[%s]\n\\centering\n\\begingroup\\color{red}\n%s\\endgroup\n'
             '\\caption{\\rev{%s}}\\label{%s}\n\\end{figure}\n' % (pos, body, caption, label))
