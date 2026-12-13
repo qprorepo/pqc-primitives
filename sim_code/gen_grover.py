@@ -1,5 +1,3 @@
-"""Grover circuits: (i) key search against a 2-round toy SPN (GF(16) S-box),
-(ii) Grover for a multivariate-quadratic (MQ) system over F2."""
 import itertools, math, random
 import numpy as np
 from qc import *
