@@ -1,5 +1,3 @@
-"""Entanglement-based QKD circuits: E91/CHSH Bell-test round (with optional intercept-resend Eve)
-and a three-party GHZ (Mermin) test circuit."""
 import math
 import numpy as np
 from qc import *
